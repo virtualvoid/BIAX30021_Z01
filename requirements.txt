@@ -1,0 +1,6 @@
+ucimlrepo
+seaborn
+pandas
+matplotlib
+scipy
+statsmodels
